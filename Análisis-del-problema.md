@@ -1,4 +1,5 @@
 # Escenario
+Un administrador del gimnasio registra un nuevo usuario, crea una rutina con sus respectivos ejercicios y la asigna al usuario así como al entrenador. Al final, se imprime un resumen de asignaciones para verificar el proceso.
 
 # Actores principales:
 
@@ -7,4 +8,4 @@
 - **Usuario del gimnasio: Persona registrada que sigue un rutina personalizada. **
 
 ## Problema a solucionar
-Un gimnasio desea un sistema que permita registrar 
+Un gimnasio desea un sistema que permita registrar a sus usuarios, crear rutinas de entrenamiento personalizadas (por ejemplo: bajar de peso, ganar masa muscular, mejorar condición física) y asignar entrenadores a cada usuario, buscar usuarios, rutinas y entrenadores.
