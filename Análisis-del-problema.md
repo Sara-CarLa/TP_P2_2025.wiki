@@ -1,7 +1,7 @@
 # Escenario
 Un administrador del gimnasio registra un nuevo usuario, crea una rutina con sus respectivos ejercicios y la asigna al usuario así como al entrenador. Al final, se imprime un resumen de asignaciones para verificar el proceso.
 
-# Actores principales:
+# 👥 Actores principales:
 
 - **Administrador del gimnasio: Gestiona usuarios, entrenadores y rutinas.**
 - **Entrenador: Tiene un registro y una especialidad (cario, fuerza, etc.), puede tener usuarios asignados.**
