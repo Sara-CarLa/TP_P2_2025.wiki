@@ -1,4 +1,4 @@
-# Requerimientos funcionales
+# 🔧 Requerimientos funcionales
 
 * El sistema debe permitir registrar nuevos usuarios con nombre, edad y objetivos de entrenamiento.
 * El sistema debe permitir registrar entrenadores con su nombre y especialidad.
@@ -8,7 +8,7 @@
 * El sistema debe permitir mostrar qué entrenador está asignado a cada usuario.
 * El sistema debe permitir buscar usuarios, entrenadores y rutinas por su nombre.
 
-## Requerimientos no funcionales
+# 🔒 Requerimientos no funcionales
 
 * La interfaz debe ser de línea de comandos (consola).
 * El código debe estar estructurado siguiendo principios SOLID.
