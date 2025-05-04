@@ -3,7 +3,7 @@ Un administrador del gimnasio registra un nuevo usuario, crea una rutina con sus
 
 # Actores principales:
 
-- **Administrador del gimnasio: Gestiona usuarios, entrenadores y rutinas. **
+- *Administrador del gimnasio: Gestiona usuarios, entrenadores y rutinas. *
 - **Entrenador: Tiene un registro y una especialidad (cario, fuerza, etc.), puede tener usuarios asignados. **
 - **Usuario del gimnasio: Persona registrada que sigue un rutina personalizada. **
 
